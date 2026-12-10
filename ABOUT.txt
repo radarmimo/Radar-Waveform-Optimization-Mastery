@@ -1,0 +1,5 @@
+Repository: Radar-Waveform-Optimization-Mastery
+Description: Short-course materials for Radar Waveform Optimization Mastery at European Microwave Week 2024.
+Website: https://radarmimo.com
+Topics: radar waveform-design education short-course eumw
+Visibility: Private initially; review permissions and included third-party materials before public release.
